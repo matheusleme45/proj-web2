@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home/Admin - Loja</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  
+    <header class="topo">
+        <div class="logo">
+            <img src="../site/img/logo.jpg" alt="logo da Loja">
+        </div>
+        <nav class="menu">
+            <ul>
+                <li><a href="../admin/admin.html">Produtos</a></li>
+                <li><a href="../admin/estoque/estoque.html">Estoque</a></li>
+                <li><a href="/site/home/home.html">Voltar a tela do cliente</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <section class="image-slider">
+        <img src="../site/img/Promoção3.avif" alt="Promoção 1" class="slider-image">
+        <img src="../site/img/promo2.avif" alt="Promoção 2" class="slider-image">
+        <img src="../site/img/Promo1.avif" alt="Promoção 3" class="slider-image">
+    </section>
+
+     <section id="admin-panel">
+    <h2>Painel Administrativo</h2>
+
+    <div id="add-product">
+        <input type="text" id="nome-produto" placeholder="Nome do produto">
+        <input type="number" id="preco-produto" placeholder="Preço">
+        <input type="file" id="foto-produto" accept="image/*">
+        <button id="btn-adicionar">Adicionar Produto</button>
+    </div>
+</section>
+
+<section class="product-carousel">
+    <div class="carousel-container" id="carousel-container">
+    </div>
+</section>
+
+
+
+    <section class="product-carousel">
+        <div class="carousel-container">
+            <div class="product">
+                <img src="../site/img/skate.jpg" alt="Kit Camisetas Masculinas">
+                <h2>Kit Camisetas Masculinas</h2>
+                <button class="buy-btn">Entrar</button>
+            </div>
+            <div class="product">
+                <img src="../site/img/skate feminino.webp" alt="Roupas Femininas">
+                <h2>Roupas Femininas</h2>
+                <button class="buy-btn">Entrar</button>
+            </div>
+            <div class="product">
+                <img src="../site/img/infantil.webp" alt="Roupas Infantis">
+                <h2>Roupas Infantis</h2>
+                <button class="buy-btn">Entrar</button>
+            </div>
+        </div>
+    </section>
+
+
+   
+    <footer>
+        <p>&copy; 2025 Minha Loja | Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="admin.js" defer></script>
+</body>
+</html>

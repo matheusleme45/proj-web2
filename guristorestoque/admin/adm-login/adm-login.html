@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Guristore ADM</title>
+    <link rel="stylesheet" href="adm-login.css">
+</head>
+<body>
+    
+    <div class="home-background"></div>
+
+    <div class="login-wrapper">
+        <div class="login-container">
+            <img src="/site/img/logo.jpg" alt="Guri Store">
+            <h2>Login <span class="brand-name">Administrativo</span></h2>
+            
+            <form class="login-form" onsubmit="fazerLogin(event)">
+                <div class="input-group">
+                    <label for="username">Matricula</label>
+                    <input type="text" id="username" name="username" placeholder="Digite sua matricula" autocomplete="off">
+                </div>
+                <div class="input-group">
+                    <label for="password">Senha</label>
+                    <input type="password" id="password" name="password" placeholder="Digite sua senha" autocomplete="off">
+                </div>
+
+                <button type="submit">Entrar</button>
+            </form>
+        </div>
+    </div>
+
+
+    <script src="adm-login.js"></script>
+</body>
+</html>
